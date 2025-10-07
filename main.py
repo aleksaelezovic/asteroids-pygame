@@ -36,6 +36,10 @@ def main():
             if a.collides_with(player):
                 print("Game over!")
                 sys.exit()
+            for s in shots:
+                if a.collides_with(s):
+                    a.split()
+                    s.kill()
         for d in drawable:
             d.draw(screen)
         # Paint screen
